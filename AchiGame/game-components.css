@@ -1,0 +1,10 @@
+.title{background:none;border:0;color:#483252;font:italic 900 clamp(50px,10vw,154px)/1 Georgia,serif;letter-spacing:-.065em;text-shadow:2px 4px #ffd2bb;cursor:pointer}
+.stat,.card{background:#fff9edee;border:2px solid #5d4566;border-radius:16px;box-shadow:0 3px #977b9677}
+.stat{padding:8px 15px}
+.label{font:bold 10px monospace;letter-spacing:1.5px;display:block}
+.num{font:bold 24px monospace}
+.card{text-align:center;padding:28px 40px}
+.card h2{font:italic bold 36px Georgia;margin:0 0 20px}
+.card strong{font:bold 48px monospace}
+.card p{margin:5px 0 20px}
+.replay{font:inherit;font-weight:bold;color:inherit;border:2px solid;border-radius:9px;background:#ffe193;padding:8px 16px;cursor:pointer}

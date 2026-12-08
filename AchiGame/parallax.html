@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Parallax</title>
+  <link rel="stylesheet" href="game-components.css">
+  <link rel="stylesheet" href="component-preview.css">
+</head>
+<body data-component="parallax">
+  <main>
+    <h1>Parallax</h1>
+    <nav aria-label="Navigation"><a href="IKEA.html">IKEA</a> <a href="index.html">Game</a></nav>
+    <h2>Combined</h2>
+    <div class="controls">
+      <label>Speed <input id="speed" type="range" min="0" max="3" step="0.1"></label>
+      <output id="speed-value" for="speed"></output>
+      <button id="reset-speed" type="button">Reset to default</button>
+    </div>
+    <p class="source">
+      <a href="settings.js">settings.js</a> · <code>preview.parallaxSpeedMultiplier</code> · <code>component-preview.js → parallax()</code><br>
+      <a href="settings.js">settings.js</a> · <code>motion.runSpeed</code> / <code>motion.introSpeed</code> · <code>game.js → step() / frame()</code>
+    </p>
+    <canvas class="stage landscape" width="1800" height="950" data-layer="all" data-top="0" role="img" aria-label="Combined parallax landscape"></canvas>
+    <h2>Sky</h2>
+    <canvas class="stage landscape" width="1800" height="950" data-layer="sky" data-top="0" role="img" aria-label="Sky"></canvas>
+    <h2>Sun</h2>
+    <canvas class="stage landscape" width="1800" height="280" data-layer="sun" data-top="40" role="img" aria-label="Sun"></canvas>
+    <h2>Clouds</h2>
+    <canvas class="stage landscape" width="1800" height="190" data-layer="clouds" data-top="20" role="img" aria-label="Clouds"></canvas>
+    <h2>Mountains</h2>
+    <canvas class="stage landscape" width="1800" height="450" data-layer="mountains" data-top="115" role="img" aria-label="Mountains"></canvas>
+    <h2>Hills</h2>
+    <canvas class="stage landscape" width="1800" height="400" data-layer="hills" data-top="195" role="img" aria-label="Hills"></canvas>
+    <h2>Trees</h2>
+    <canvas class="stage landscape" width="1800" height="200" data-layer="trees" data-top="245" role="img" aria-label="Trees"></canvas>
+    <h2>Meadow</h2>
+    <canvas class="stage landscape" width="1800" height="160" data-layer="meadow" data-top="315" role="img" aria-label="Meadow"></canvas>
+    <h2>Flowers</h2>
+    <canvas class="stage landscape" width="1800" height="120" data-layer="flowers" data-top="325" role="img" aria-label="Flowers"></canvas>
+    <h2>Ground</h2>
+    <canvas class="stage landscape" width="1800" height="200" data-layer="ground" data-top="375" role="img" aria-label="Ground"></canvas>
+  </main>
+  <script src="settings.js"></script>
+  <script src="game-components.js"></script>
+  <script src="component-preview.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Timer</title>
+  <link rel="stylesheet" href="game-components.css">
+  <link rel="stylesheet" href="component-preview.css">
+</head>
+<body data-component="timer">
+  <main>
+    <h1>Timer</h1>
+    <nav aria-label="Navigation"><a href="IKEA.html">IKEA</a> <a href="index.html">Game</a></nav>
+    <div class="copy-editors">
+      <div>
+        <label>Timer label <input type="text" data-copy-input="timerLabel"></label>
+        <small class="source"><a href="settings.js">settings.js</a> · <code>copy.timerLabel</code> · <code>index.html → .stats</code></small>
+      </div>
+    </div>
+    <div class="controls">
+      <button type="button" id="toggle">Start</button>
+      <button type="button" id="reset">Reset</button>
+    </div>
+    <p class="source"><a href="settings.js">settings.js</a> · <code>roundSeconds</code> · <code>game.js → refresh() / step()</code></p>
+    <div class="stat"><span class="label" data-copy="timerLabel"></span><span class="num" id="time"></span></div>
+  </main>
+  <script src="settings.js"></script>
+  <script src="game-components.js"></script>
+  <script src="component-preview.js"></script>
+</body>
+</html>

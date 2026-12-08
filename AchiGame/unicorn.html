@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unicorn</title>
+  <link rel="stylesheet" href="game-components.css">
+  <link rel="stylesheet" href="component-preview.css">
+</head>
+<body data-component="unicorn">
+  <main>
+    <h1>Unicorn</h1>
+    <nav aria-label="Navigation"><a href="IKEA.html">IKEA</a> <a href="index.html">Game</a></nav>
+    <div class="controls">
+      <label>Rest pose
+        <select id="rest-pose">
+          <option value="graze">Grazing</option>
+          <option value="lounge">Lounging with a cocktail</option>
+          <option value="read">Reading a book</option>
+          <option value="sandwich">Eating a sandwich</option>
+        </select>
+      </label>
+      <button type="button" id="walk">Walk</button>
+      <button type="button" id="rest" disabled>Rest</button>
+      <button type="button" id="jump" disabled>Jump</button>
+    </div>
+    <canvas class="stage sprite" width="800" height="400" role="img" aria-label="Unicorn animation preview"></canvas>
+  </main>
+  <script src="settings.js"></script>
+  <script src="game-components.js"></script>
+  <script src="component-preview.js"></script>
+</body>
+</html>

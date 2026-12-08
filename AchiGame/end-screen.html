@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>End Screen</title>
+  <link rel="stylesheet" href="game-components.css">
+  <link rel="stylesheet" href="component-preview.css">
+</head>
+<body data-component="end-screen">
+  <main>
+    <h1>End Screen</h1>
+    <nav aria-label="Navigation"><a href="IKEA.html">IKEA</a> <a href="index.html">Game</a></nav>
+    <div class="copy-editors">
+      <div>
+        <label>Heading <input type="text" data-copy-input="endHeading"></label>
+        <small class="source"><a href="settings.js">settings.js</a> · <code>copy.endHeading</code> · <code>index.html → .card h2</code></small>
+      </div>
+      <div>
+        <label>Final score label <input type="text" data-copy-input="finalScoreLabel"></label>
+        <small class="source"><a href="settings.js">settings.js</a> · <code>copy.finalScoreLabel</code> · <code>index.html → .card .label</code></small>
+      </div>
+      <div>
+        <label>Collection summary <input type="text" data-copy-input="collectionSummary" aria-describedby="collection-source"></label>
+        <small class="source" id="collection-source"><a href="settings.js">settings.js</a> · <code>copy.collectionSummary</code> · <code>game-components.js → collectionText()</code><br>
+          <code>{collected}</code>, <code>{total}</code>, <code>{percent}</code>
+        </small>
+      </div>
+      <div>
+        <label>Replay button <input type="text" data-copy-input="replayLabel"></label>
+        <small class="source"><a href="settings.js">settings.js</a> · <code>copy.replayLabel</code> · <code>index.html → .replay</code></small>
+      </div>
+    </div>
+    <div class="controls">
+      <label>Collected <input id="collected" type="number" min="0" max="180" value="36"></label>
+      <label>Total <input id="total" type="number" min="0" value="180"></label>
+    </div>
+    <div class="stage end-stage end">
+      <section class="card">
+        <h2 data-copy="endHeading"></h2>
+        <span class="label" data-copy="finalScoreLabel"></span>
+        <strong id="final-score"></strong>
+        <p id="collection"></p>
+        <form action="index.html"><button class="replay" data-copy="replayLabel"></button></form>
+      </section>
+    </div>
+  </main>
+  <script src="settings.js"></script>
+  <script src="game-components.js"></script>
+  <script src="component-preview.js"></script>
+</body>
+</html>
