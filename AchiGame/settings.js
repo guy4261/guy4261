@@ -12,7 +12,6 @@ const gameSettings = {
   },
   motion: {
     runSpeed: 244,
-    introSpeed: 65,
     gravity: 1540,
     jumpSpeed: 620,
     restTransitionSeconds: 0.65,

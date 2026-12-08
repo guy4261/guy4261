@@ -156,7 +156,6 @@ function frame(now){
     const animationStep=Math.min(dt,.1);
     const amount=animationStep/motion.restTransitionSeconds;
     restAge+=animationStep;
-    if(state==='title')world+=animationStep*motion.introSpeed;
     if(state==='starting'){
       restAmount=Math.max(0,restAmount-amount);
       if(restAmount===0)startRun();
